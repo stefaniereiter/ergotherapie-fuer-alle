@@ -148,7 +148,6 @@ img[src*="christina-praxis"] { object-position: 50% 12%; }
 img[src*="christina-stehend"] { object-position: 50% 15%; }
 img[src*="christina-sprossenwand"] { object-position: 50% 20%; }
 img[src*="christina-regal"] { object-position: 50% 25%; }
-img[src*="saugnapf-spiel"] { object-position: 50% 60%; }
 img[src*="praxisraum-regal"] { object-position: 50% 70%; }
 .photo { width: 100%; object-fit: cover; border-radius: var(--radius); }
 .photo-3-2 { aspect-ratio: 3 / 2; }
