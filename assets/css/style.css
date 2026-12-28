@@ -71,6 +71,7 @@ address { font-style: normal; }
 .bg-sage .eyebrow::before { background: var(--ink); }
 .star-list li { position: relative; padding-left: 24px; }
 .star-list li::before { position: absolute; left: 0; top: .55em; width: 11px; height: 10px; }
+.list-lines.star-list li { padding-left: 24px; }
 .list-lines.star-list li::before { top: calc(12px + .55em); }
 .icon { flex-shrink: 0; color: var(--sage-dark); }
 .bg-sage .icon { color: var(--ink); }
@@ -131,6 +132,7 @@ address { font-style: normal; }
 .note { display: flex; align-items: flex-start; gap: 14px; background: var(--ground); border-radius: 16px; padding: 18px 24px; font-size: 16px; }
 .note-icon { flex-shrink: 0; margin-top: 1px; color: var(--sage-dark); }
 .panel .note { background: var(--white); color: var(--ink); }
+.panel-white { background: var(--white); }
 
 /* Schritte */
 .steps li { display: flex; flex-direction: column; gap: 12px; padding-top: 24px; border-top: 1.5px solid var(--olive); }
