@@ -143,6 +143,13 @@ address { font-style: normal; }
 .step-strong { font-size: 16px; font-weight: 500; color: var(--ink); }
 
 /* Fotos */
+/* Bildausschnitte: Gesichter und Motive im Bild halten */
+img[src*="christina-praxis"] { object-position: 50% 12%; }
+img[src*="christina-stehend"] { object-position: 50% 15%; }
+img[src*="christina-sprossenwand"] { object-position: 50% 20%; }
+img[src*="christina-regal"] { object-position: 50% 25%; }
+img[src*="saugnapf-spiel"] { object-position: 50% 60%; }
+img[src*="praxisraum-regal"] { object-position: 50% 70%; }
 .photo { width: 100%; object-fit: cover; border-radius: var(--radius); }
 .photo-3-2 { aspect-ratio: 3 / 2; }
 .split-stretch { align-items: stretch; }
@@ -262,6 +269,8 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   body.nav-open { overflow: hidden; }
 
   .badge { left: 16px; }
+  .hero-media > img { aspect-ratio: 1 / 1; }
+  .hero-media { max-width: 560px; }
 }
 @media (max-width: 720px) {
   :root { --section: 64px; --r-md: 12px; --r-lg: 24px; --inset: 8px; --sheet: var(--r-lg); }
@@ -275,7 +284,7 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
 
   .hero { padding: 24px 0 56px; }
   .hero-text { gap: 20px; }
-  .hero-media > img { aspect-ratio: 4 / 3; border-radius: var(--r-md); }
+  .hero-media > img { aspect-ratio: 1 / 1; border-radius: var(--r-md); }
   .badge { left: 12px; right: 12px; bottom: 12px; padding: 10px 14px 10px 10px; border-radius: var(--r-md); }
   .badge img { width: 44px; height: 44px; }
   .checks { flex-direction: column; gap: 8px; }
