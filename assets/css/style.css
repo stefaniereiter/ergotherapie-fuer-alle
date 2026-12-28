@@ -281,6 +281,9 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   .badge { left: 16px; }
   .hero-media { order: -1; max-width: 640px; }
   .hero-media > img { aspect-ratio: 4 / 3; object-position: 50% 18%; }
+  .about-photo { order: -1; flex: 0 0 auto; }
+  .about-photo img { width: 132px; height: 132px; max-width: none; aspect-ratio: 1 / 1; border-radius: 50%; object-position: center; box-shadow: 0 0 0 4px var(--ground); }
+  .hero .split:has(.about-photo) { gap: 24px; }
 }
 @media (max-width: 720px) {
   :root { --section: 64px; --r-md: 12px; --r-lg: 24px; --inset: 8px; --sheet: var(--r-lg); }
