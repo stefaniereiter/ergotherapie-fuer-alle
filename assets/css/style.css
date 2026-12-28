@@ -56,7 +56,7 @@ address { font-style: normal; }
 .bg-sage { background: var(--sage); }
 .bg-sage-light { background: var(--sage-light); }
 .stack { display: flex; flex-direction: column; gap: 20px; }
-.split-reverse { flex-wrap: wrap-reverse; }
+.split-reverse { flex-direction: row-reverse; }
 .section-join-top { padding-top: calc(var(--section) / 2); }
 .section-join-bottom { padding-bottom: calc(var(--section) / 2); }
 .stack-lg { display: flex; flex-direction: column; gap: 48px; }
