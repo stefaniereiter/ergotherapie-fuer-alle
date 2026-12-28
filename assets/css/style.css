@@ -245,6 +245,14 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
 /* Responsive */
 /* Mobiles Menü (nur sichtbar unter 960 px) */
 .nav-extra { display: none; }
+/* Über mich: rundes Porträt neben dem Namen */
+.hero-text.has-face { display: block; max-width: 820px; }
+.br-m { display: none; }
+.hero-text.has-face > * + * { margin-top: 24px; }
+.hero-text.has-face > .eyebrow { margin-top: 12px; }
+.about-face { display: block; float: right; position: relative; width: 240px; height: 240px; margin: 0 0 16px 40px; shape-outside: circle(50%); shape-margin: 16px; }
+.about-face img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 6px var(--ground); }
+.about-face::after { content: ""; position: absolute; left: 6px; bottom: 14px; width: 56px; height: 56px; border-radius: 50%; background: var(--ground) url("../img/stern.svg") center / 26px no-repeat; box-shadow: 0 4px 12px rgba(43, 46, 38, .15); }
 
 @media (max-width: 960px) {
   .site-header { position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 rgba(43, 46, 38, .08); }
@@ -281,9 +289,9 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   .badge { left: 16px; }
   .hero-media { order: -1; max-width: 640px; }
   .hero-media > img { aspect-ratio: 4 / 3; object-position: 50% 18%; }
-  .about-photo { order: -1; flex: 0 0 auto; }
-  .about-photo img { width: 132px; height: 132px; max-width: none; aspect-ratio: 1 / 1; border-radius: 50%; object-position: center; box-shadow: 0 0 0 4px var(--ground); }
-  .hero .split:has(.about-photo) { gap: 24px; }
+  .about-face { width: 132px; height: 132px; margin: 0 0 8px 16px; }
+  .br-m { display: inline; }
+  .about-face::after { width: 38px; height: 38px; background-size: 18px; left: -2px; bottom: 4px; }
 }
 @media (max-width: 720px) {
   :root { --section: 64px; --r-md: 12px; --r-lg: 24px; --inset: 8px; --sheet: var(--r-lg); }
