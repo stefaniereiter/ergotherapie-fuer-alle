@@ -279,8 +279,8 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   body.nav-open { overflow: hidden; }
 
   .badge { left: 16px; }
-  .hero-media { order: -1; max-width: 560px; }
-  .hero-media > img { aspect-ratio: 1 / 1; }
+  .hero-media { order: -1; max-width: 640px; }
+  .hero-media > img { aspect-ratio: 4 / 3; object-position: 50% 18%; }
 }
 @media (max-width: 720px) {
   :root { --section: 64px; --r-md: 12px; --r-lg: 24px; --inset: 8px; --sheet: var(--r-lg); }
@@ -295,7 +295,7 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
 
   .hero { padding: 24px 0 56px; }
   .hero-text { gap: 20px; }
-  .hero-media > img { aspect-ratio: 1 / 1; border-radius: var(--r-md); }
+  .hero-media > img { aspect-ratio: 4 / 3; border-radius: var(--r-md); }
   .hero .split { gap: 28px; }
   .badge { left: 12px; right: 12px; bottom: 12px; padding: 10px 14px 10px 10px; border-radius: var(--r-md); }
   .badge img { width: 44px; height: 44px; }
