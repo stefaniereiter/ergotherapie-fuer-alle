@@ -15,6 +15,7 @@ DirectorySlash On
   # Alte WordPress-Adressen umleiten
   RewriteRule ^(wp-admin|wp-login\.php|wp-content|wp-includes|feed)(/.*)?$ / [L,R=301]
   RewriteRule ^(startseite|home)/?$ / [L,R=301]
+  RewriteRule ^(sitemap_index|wp-sitemap|page-sitemap|post-sitemap)\.xml$ /sitemap.xml [L,R=301]
 
   # Interne Dateien nicht ausliefern
   RewriteRule ^(README\.md|\.git.*)$ - [F,L]
