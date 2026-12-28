@@ -237,7 +237,7 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
 .site-footer a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 4px; }
 .site-footer .footer-cta { margin-top: 12px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border: 1px solid rgba(228, 230, 222, .35); border-radius: var(--r-sm); color: var(--white); }
 .site-footer .footer-cta:hover { background: var(--sage-light); color: var(--olive-dark); text-decoration: none; border-color: var(--sage-light); }
-.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; margin-top: 56px; padding-top: 20px; padding-bottom: 24px; font-size: 13px; color: var(--sage); position: relative; z-index: 1; }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; margin-top: 56px; padding-top: 24px; padding-bottom: calc(28px + env(safe-area-inset-bottom)); font-size: 13px; color: var(--sage); position: relative; z-index: 1; }
 .footer-bottom { background: linear-gradient(rgba(228, 230, 222, .15), rgba(228, 230, 222, .15)) top center / calc(100% - 2 * var(--wrap-pad, 40px)) 1px no-repeat; }
 .footer-legal { display: flex; gap: 20px; }
 .site-footer .footer-bottom a { color: var(--sage); }
@@ -336,7 +336,7 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   .footer-grid > :nth-child(4) { grid-area: seiten; }
   .footer-brand img { height: 72px; }
   .footer-col { font-size: 16px; gap: 8px; }
-  .footer-bottom { margin-top: 40px; }
+  .footer-bottom { margin-top: 40px; flex-direction: column; gap: 10px; padding-top: 24px; padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
 }
 @media (max-width: 380px) {
   .wrap { padding: 0 16px; }
