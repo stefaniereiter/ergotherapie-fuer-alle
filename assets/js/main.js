@@ -25,13 +25,3 @@
     if (m.matches) setOpen(false);
   });
 })();
-
-// Header: Schatten und kompakte Höhe beim Scrollen
-(function () {
-  var header = document.querySelector('.site-header');
-  if (!header) return;
-  var ticking = false;
-  function update() { header.classList.toggle('is-scrolled', window.scrollY > 8); ticking = false; }
-  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  update();
-})();
