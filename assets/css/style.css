@@ -142,6 +142,8 @@ address { font-style: normal; }
 /* Fotos */
 .photo { width: 100%; object-fit: cover; border-radius: var(--radius); }
 .photo-3-2 { aspect-ratio: 3 / 2; }
+.split-stretch { align-items: stretch; }
+.photo-fill { height: auto; align-self: stretch; min-height: 320px; }
 .photo-4-5 { aspect-ratio: 4 / 5; object-position: top; border-radius: 28px; }
 .portrait { max-width: 480px; }
 .gallery-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
@@ -288,6 +290,7 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   .note { padding: 16px 18px; }
   .photo-4-5 { aspect-ratio: 1 / 1; border-radius: 20px; }
   .portrait { max-width: 100%; }
+  .photo-fill { height: auto; min-height: 0; aspect-ratio: 3 / 2; }
   .facts dt { font-size: 26px; }
   .section-head { align-items: stretch; flex-direction: column; }
   .section-head .btn { align-self: flex-start; }
