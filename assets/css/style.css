@@ -290,6 +290,7 @@ main > .section.bg-sage, main > .section.bg-sage-light, main > .cta-band { margi
   .hero-media { order: -1; max-width: 640px; }
   .hero-media > img { aspect-ratio: 4 / 3; object-position: 50% 18%; }
   .about-face { width: 132px; height: 132px; margin: 0 0 8px 16px; }
+  .photo-hallo { order: -1; aspect-ratio: 3 / 2 !important; object-position: 50% 18% !important; }
   .br-m { display: inline; }
   .about-face::after { width: 38px; height: 38px; background-size: 18px; left: -2px; bottom: 4px; }
 }
